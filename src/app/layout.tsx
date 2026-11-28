@@ -29,6 +29,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: `${SITE_CONFIG.domain}/`,
   },
+  other: {
+    'msvalidate.01': '840621A25026B50E14877090CCB231E0',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
