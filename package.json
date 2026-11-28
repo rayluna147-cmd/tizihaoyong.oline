@@ -10,6 +10,7 @@
     "postbuild:index": "npx pagefind --site out",
     "validate": "tsx scripts/validate-data.ts",
     "verify": "tsx scripts/verify-build.ts",
+    "indexnow": "tsx scripts/indexnow.ts",
     "lint": "next lint"
   },
   "dependencies": {
