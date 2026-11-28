@@ -1,0 +1,66 @@
+{
+  "updatedAt": "2026-11-28",
+  "coreHubs": {
+    "airport": {
+      "url": "/airport-recommend/",
+      "linksTo": [
+        "/airport-ranking/",
+        "/pricing/",
+        "/airport-vs-vpn/",
+        "/brands/guangnianti/",
+        "/brands/jilianyun/",
+        "/brands/kuaili/",
+        "/brands/sujie/",
+        "/brands/bianyuanjiedian/",
+        "/brands/kexinyun/"
+      ]
+    },
+    "ladder": {
+      "url": "/ladder-recommend/",
+      "linksTo": [
+        "/ladder-ranking/",
+        "/beginner-guide/",
+        "/clients/",
+        "/ai-tutorials/",
+        "/brands/guangnianti/",
+        "/brands/jilianyun/",
+        "/brands/kuaili/",
+        "/brands/sujie/",
+        "/brands/bianyuanjiedian/",
+        "/brands/kexinyun/"
+      ]
+    }
+  },
+  "brands": [
+    {
+      "brand": "光年梯",
+      "archiveUrl": "/brands/guangnianti/",
+      "reviewUrl": "/reviews/guangnianti-review/"
+    },
+    {
+      "brand": "极连云",
+      "archiveUrl": "/brands/jilianyun/",
+      "reviewUrl": "/reviews/jilianyun-review/"
+    },
+    {
+      "brand": "快狸",
+      "archiveUrl": "/brands/kuaili/",
+      "reviewUrl": "/reviews/kuaili-review/"
+    },
+    {
+      "brand": "速界",
+      "archiveUrl": "/brands/sujie/",
+      "reviewUrl": "/reviews/sujie-review/"
+    },
+    {
+      "brand": "边缘节点",
+      "archiveUrl": "/brands/bianyuanjiedian/",
+      "reviewUrl": "/reviews/bianyuanjiedian-review/"
+    },
+    {
+      "brand": "可信云",
+      "archiveUrl": "/brands/kexinyun/",
+      "reviewUrl": "/reviews/kexinyun-review/"
+    }
+  ]
+}

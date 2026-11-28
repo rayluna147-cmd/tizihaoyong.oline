@@ -1,0 +1,229 @@
+@import "tailwindcss";
+
+:root {
+  --obsidian: #08090B;
+  --graphite: #17191D;
+  --gunmetal: #34383E;
+  --steel: #858B93;
+  --titanium: #C7CCD2;
+  --platinum: #F0F2F4;
+}
+
+@layer base {
+  html {
+    background-color: var(--obsidian);
+    color: var(--platinum);
+    scroll-behavior: smooth;
+    font-family: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--obsidian);
+    color: var(--platinum);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--titanium);
+    color: var(--obsidian);
+  }
+}
+
+/* Brushed Aluminum & Machined Chrome Surfaces */
+.chrome-surface {
+  background: linear-gradient(145deg, #1b1e23 0%, #111317 55%, #0c0d10 100%);
+  border: 1px solid rgba(199, 204, 210, 0.14);
+  box-shadow:
+    inset 0 1px 0 rgba(240, 242, 244, 0.08),
+    0 12px 40px rgba(0, 0, 0, 0.55);
+}
+
+.chrome-plate {
+  position: relative;
+  background: linear-gradient(160deg, #1e2127 0%, #14161a 48%, #0d0f12 100%);
+  border: 1px solid rgba(199, 204, 210, 0.18);
+  overflow: hidden;
+}
+
+.chrome-plate::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(240, 242, 244, 0.09),
+    transparent 60%
+  );
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.chrome-plate:hover::before {
+  opacity: 1;
+}
+
+/* Metallic Light Sweep */
+.metallic-sweep {
+  position: relative;
+  overflow: hidden;
+}
+
+.metallic-sweep::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(240, 242, 244, 0.12) 48%,
+    rgba(240, 242, 244, 0.24) 50%,
+    transparent 100%
+  );
+  transform: skewX(-18deg);
+  transition: left 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.metallic-sweep:hover::after {
+  left: 140%;
+}
+
+/* Chrome Text Finish */
+.text-chrome {
+  background: linear-gradient(180deg, #F0F2F4 0%, #C7CCD2 52%, #858B93 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Industrial Hairline Grid & Precision Ticks */
+.industrial-grid {
+  background-image:
+    linear-gradient(to right, rgba(199, 204, 210, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(199, 204, 210, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.precision-rule {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(199, 204, 210, 0.35) 0%, rgba(199, 204, 210, 0.08) 65%, transparent 100%);
+}
+
+/* Article Prose Styling (Chrome Noir) */
+.noir-prose {
+  color: #C7CCD2;
+  line-height: 1.85;
+  font-size: 1.02rem;
+}
+
+.noir-prose h2 {
+  color: #F0F2F4;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-top: 2.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid rgba(199, 204, 210, 0.14);
+  scroll-margin-top: 6rem;
+}
+
+.noir-prose h3 {
+  color: #F0F2F4;
+  font-size: 1.18rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  scroll-margin-top: 6rem;
+}
+
+.noir-prose p {
+  margin-bottom: 1.2rem;
+}
+
+.noir-prose ul,
+.noir-prose ol {
+  margin-bottom: 1.25rem;
+  padding-left: 1.4rem;
+}
+
+.noir-prose ul {
+  list-style-type: square;
+}
+
+.noir-prose ol {
+  list-style-type: decimal;
+}
+
+.noir-prose li {
+  margin-bottom: 0.45rem;
+}
+
+.noir-prose strong {
+  color: #F0F2F4;
+  font-weight: 600;
+}
+
+.noir-prose a {
+  color: #F0F2F4;
+  text-decoration: underline;
+  text-decoration-color: rgba(199, 204, 210, 0.45);
+  text-underline-offset: 4px;
+  transition: text-decoration-color 0.2s ease;
+}
+
+.noir-prose a:hover {
+  text-decoration-color: #F0F2F4;
+}
+
+.noir-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.75rem 0;
+  font-size: 0.92rem;
+}
+
+.noir-prose th {
+  text-align: left;
+  padding: 0.75rem 0.9rem;
+  background: #17191D;
+  color: #F0F2F4;
+  border: 1px solid rgba(199, 204, 210, 0.16);
+  font-weight: 600;
+}
+
+.noir-prose td {
+  padding: 0.7rem 0.9rem;
+  border: 1px solid rgba(199, 204, 210, 0.1);
+}
+
+.noir-prose blockquote {
+  border-left: 2px solid #C7CCD2;
+  padding: 0.75rem 1.25rem;
+  margin: 1.5rem 0;
+  background: rgba(23, 25, 29, 0.7);
+  color: #C7CCD2;
+}
+
+.noir-prose code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  background: #17191D;
+  border: 1px solid rgba(199, 204, 210, 0.16);
+  padding: 0.12rem 0.38rem;
+  font-size: 0.88em;
+  color: #F0F2F4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .metallic-sweep::after {
+    transition: none;
+  }
+}

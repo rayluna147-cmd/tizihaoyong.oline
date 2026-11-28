@@ -1,0 +1,79 @@
+{
+  "primaryNav": [
+    { "label": "首页", "href": "/", "code": "00" },
+    {
+      "label": "机场推荐",
+      "href": "/airport-recommend/",
+      "code": "01",
+      "children": [
+        { "label": "机场推荐总览", "href": "/airport-recommend/", "desc": "双核心专题之一 · 场景化机场选择指南" },
+        { "label": "机场综合排行榜", "href": "/airport-ranking/", "desc": "六大收录品牌价格、流量与性价比动态对比" },
+        { "label": "机场与VPN区别", "href": "/airport-vs-vpn/", "desc": "协议、路由与适用场景深度解析" },
+        { "label": "机场新手选择指南", "href": "/articles/airport-beginner-guide/", "desc": "从零开始选对第一家月付机场" },
+        { "label": "IPLC专线与中转区别", "href": "/articles/iplc-vs-relay/", "desc": "线路架构与晚高峰稳定性基础原理" }
+      ]
+    },
+    {
+      "label": "梯子推荐",
+      "href": "/ladder-recommend/",
+      "code": "02",
+      "children": [
+        { "label": "梯子推荐总览", "href": "/ladder-recommend/", "desc": "双核心专题之一 · 面向日常与多设备用户" },
+        { "label": "梯子综合排行榜", "href": "/ladder-ranking/", "desc": "按设备、预算与流量快速筛选" },
+        { "label": "梯子新手入门指南", "href": "/articles/ladder-beginner-guide/", "desc": "手机、电脑通用选择与避坑建议" },
+        { "label": "新手完整入门中心", "href": "/beginner-guide/", "desc": "从概念理解到客户端配置的一站式路径" }
+      ]
+    },
+    { "label": "品牌档案", "href": "/brands/", "code": "03" },
+    { "label": "深度评测", "href": "/reviews/", "code": "04" },
+    { "label": "套餐研究", "href": "/pricing/", "code": "05" },
+    { "label": "客户端", "href": "/clients/", "code": "06" },
+    { "label": "网络百科", "href": "/knowledge/", "code": "07" },
+    { "label": "AI教程", "href": "/ai-tutorials/", "code": "08" },
+    { "label": "故障排查", "href": "/troubleshooting/", "code": "09" }
+  ],
+  "footerGroups": [
+    {
+      "title": "核心专题",
+      "links": [
+        { "label": "机场推荐", "href": "/airport-recommend/" },
+        { "label": "梯子推荐", "href": "/ladder-recommend/" },
+        { "label": "机场排行榜", "href": "/airport-ranking/" },
+        { "label": "梯子排行榜", "href": "/ladder-ranking/" },
+        { "label": "套餐价格中心", "href": "/pricing/" }
+      ]
+    },
+    {
+      "title": "品牌与评测",
+      "links": [
+        { "label": "品牌档案总览", "href": "/brands/" },
+        { "label": "光年梯评测", "href": "/reviews/guangnianti-review/" },
+        { "label": "极连云评测", "href": "/reviews/jilianyun-review/" },
+        { "label": "快狸评测", "href": "/reviews/kuaili-review/" },
+        { "label": "速界评测", "href": "/reviews/sujie-review/" },
+        { "label": "边缘节点评测", "href": "/reviews/bianyuanjiedian-review/" },
+        { "label": "可信云评测", "href": "/reviews/kexinyun-review/" }
+      ]
+    },
+    {
+      "title": "教程与知识库",
+      "links": [
+        { "label": "客户端知识库", "href": "/clients/" },
+        { "label": "网络百科", "href": "/knowledge/" },
+        { "label": "AI教程中心", "href": "/ai-tutorials/" },
+        { "label": "故障排查中心", "href": "/troubleshooting/" },
+        { "label": "新手指南", "href": "/beginner-guide/" }
+      ]
+    },
+    {
+      "title": "合规与方法论",
+      "links": [
+        { "label": "评测与排名方法论", "href": "/methodology/" },
+        { "label": "关于我们", "href": "/about/" },
+        { "label": "推广披露", "href": "/disclosure/" },
+        { "label": "隐私政策", "href": "/privacy/" },
+        { "label": "服务条款", "href": "/terms/" }
+      ]
+    }
+  ]
+}

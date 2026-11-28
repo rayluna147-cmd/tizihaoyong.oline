@@ -1,0 +1,18 @@
+{
+  "coreKeywords": [
+    { "keyword": "机场推荐", "targetUrl": "/airport-recommend/", "weight": "PRIMARY_EQUAL" },
+    { "keyword": "梯子推荐", "targetUrl": "/ladder-recommend/", "weight": "PRIMARY_EQUAL" }
+  ],
+  "plannedLongTailTopics50": [
+    "2026靠谱月付机场怎么挑", "晚高峰稳定机场实测标准", "低延迟游戏机场选购要点", "流媒体Netflix解锁原理", "ChatGPT专用节点怎么选",
+    "Claude防封号网络环境指南", "Gemini多模态办公实战", "外贸独立站跨境网络配置", "TikTok运营网络环境避坑", "YouTube 4K缓冲卡顿排查",
+    "学术科研Google Scholar访问指南", "远程办公多设备分流方案", "BGP中转与IPLC专线成本对比", "直连机场为什么晚高峰丢包", "不限设备机场的风险与真相",
+    "手机梯子省电与后台保活教程", "Mac苹果芯片Clash Verge Rev配置", "Stash规则分流进阶教程", "Surge基础配置入门", "sing-box内核与Mihomo内核对比",
+    "Quantumult X分流策略组入门", "FlClash多平台同步配置", "Hiddify跨平台新手教程", "机场订阅更新失败的7种原因", "Clash配置语法报错怎么修",
+    "小火箭导入订阅空白排查", "安卓v2rayNG无法联网排查", "Windows系统代理残留修复", "macOS代理开启后无法访问内网", "Fake-IP与Redir-Host模式区别",
+    "TUN模式原理与开启条件", "DNS污染与DoH/DoT防泄露配置", "原生IP、家宽IP与住宅IP区别", "Shadowsocks与Trojan协议对比", "VLESS Reality协议科普",
+    "Hysteria2高丢包环境表现解析", "机场日志审计与隐私边界", "丢包率与抖动对体验的影响", "流量重置日与余量计算", "不限时流量包适合什么人",
+    "季付和年付机场风险评估", "双机场主备切换最佳实践", "AI编程工具Cursor网络配置", "GitHub拉取代码慢加速方案", "Docker镜像拉取代理设置",
+    "终端命令行走代理配置教程", "iPad分屏办公梯子设置", "路由器旁路由代理入门概念", "免费梯子常见安全隐患分析", "机场跑路前常见预警信号"
+  ]
+}

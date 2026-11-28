@@ -1,0 +1,385 @@
+{
+  "updatedAt": "2026-11-28",
+  "totalRoutes": 49,
+  "articles": [
+    {
+      "title": "ChatGPT 完整使用入门教程（2026）：账号准备、提示词结构与高效办公技巧",
+      "description": "以实际生产力为核心的 ChatGPT 入门教程：涵盖注册环境要点、免费版与 Plus 差异、高质量提示词框架以及写作与编程实战场景。",
+      "slug": "chatgpt-beginner-guide",
+      "category": "ai-tutorials",
+      "tags": [
+        "ChatGPT教程",
+        "AI教程",
+        "提示词",
+        "效率工具"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/chatgpt-beginner-guide/",
+      "chineseChars": 327
+    },
+    {
+      "title": "Claude 与 Gemini 使用指南（2026）：核心能力对比与多 AI 协同工作流",
+      "description": "客观对比 Anthropic Claude 与 Google Gemini 在长文本写作、代码工程、多模态理解与日常检索上的优势，帮助你搭建高效的个人 AI 工作流。",
+      "slug": "claude-gemini-guide",
+      "category": "ai-tutorials",
+      "tags": [
+        "Claude教程",
+        "Gemini教程",
+        "AI工具对比",
+        "AI编程"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/claude-gemini-guide/",
+      "chineseChars": 327
+    },
+    {
+      "title": "机场推荐新手完整选择指南（2026）：从月付门槛、流量成本到避坑清单",
+      "description": "专为初次接触代理机场的新手准备的完整选择指南：讲透月付原则、每GB成本计算、线路术语辨别、客户端搭配与防跑路避坑建议。",
+      "slug": "airport-beginner-guide",
+      "category": "airport-guides",
+      "tags": [
+        "机场推荐",
+        "新手指南",
+        "月付机场",
+        "避坑"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/airport-beginner-guide/",
+      "chineseChars": 507
+    },
+    {
+      "title": "Android 客户端选择和使用指南（2026）：v2rayNG、FlClash 与 Hiddify 怎么选？",
+      "description": "对比安卓手机三大主流免费开源代理客户端 v2rayNG、FlClash、Hiddify 的协议兼容性、耗电表现与导入订阅步骤。",
+      "slug": "android-clients-guide",
+      "category": "clients",
+      "tags": [
+        "Android客户端",
+        "v2rayNG",
+        "FlClash",
+        "Hiddify"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/android-clients-guide/",
+      "chineseChars": 220
+    },
+    {
+      "title": "Clash Verge Rev 使用教程（2026）：Windows 与 macOS 安装、导入订阅与规则分流",
+      "description": "Clash Verge Rev（Mihomo 内核）完整图文级步骤教程：涵盖官方 GitHub 下载、订阅链接导入、系统代理开启、TUN 模式说明与常见报错排查。",
+      "slug": "clash-verge-rev-guide",
+      "category": "clients",
+      "tags": [
+        "Clash Verge Rev",
+        "Windows客户端",
+        "Mac客户端",
+        "教程"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/clash-verge-rev-guide/",
+      "chineseChars": 350
+    },
+    {
+      "title": "Shadowrocket（小火箭）使用教程（2026）：iPhone/iPad 安装、订阅导入与分流设置",
+      "description": "iOS 平台 Shadowrocket 完整使用指南：外区 Apple ID 下载注意事项、一键导入订阅、开启配置分流模式及连通性测试方法。",
+      "slug": "shadowrocket-guide",
+      "category": "clients",
+      "tags": [
+        "Shadowrocket",
+        "小火箭",
+        "iPhone梯子",
+        "iOS客户端"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/shadowrocket-guide/",
+      "chineseChars": 258
+    },
+    {
+      "title": "v2rayN 订阅导入教程（2026）：Windows 经典多核心客户端配置指南",
+      "description": "详细讲解 Windows 平台 v2rayN 的下载、订阅分组添加、节点真连接测试与系统代理模式切换，适合偏好轻量工具的用户。",
+      "slug": "v2rayn-subscription-guide",
+      "category": "clients",
+      "tags": [
+        "v2rayN",
+        "Windows客户端",
+        "订阅导入",
+        "教程"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/v2rayn-subscription-guide/",
+      "chineseChars": 302
+    },
+    {
+      "title": "Windows 机场客户端使用教程（2026）：Clash Verge Rev、v2rayN 与 Hiddify 选型",
+      "description": "全面对比 Windows 10/11 平台三大主流代理客户端的特点、系统代理与 TUN 模式差异及端口冲突解决方法。",
+      "slug": "windows-clients-guide",
+      "category": "clients",
+      "tags": [
+        "Windows梯子",
+        "Windows客户端",
+        "Clash Verge Rev",
+        "v2rayN"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/windows-clients-guide/",
+      "chineseChars": 180
+    },
+    {
+      "title": "机场和 VPN 有什么区别：协议、分流、价格与适用场景完整对比",
+      "description": "系统拆解代理机场与传统商业 VPN 的底层差异，解释为什么中文用户更常选择 Clash/v2ray 机场，以及什么场景下更适合传统 VPN。",
+      "slug": "airport-vs-vpn-guide",
+      "category": "knowledge",
+      "tags": [
+        "机场和VPN区别",
+        "网络百科",
+        "代理协议"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/airport-vs-vpn-guide/",
+      "chineseChars": 456
+    },
+    {
+      "title": "机场和 VPS 自建有什么区别？成本、维护难度与稳定性真实对比",
+      "description": "对比购买现成机场订阅与租用海外 VPS 自建节点的真实成本、技术门槛、IP 被封风险与晚高峰表现，帮你判断是否值得折腾自建。",
+      "slug": "airport-vs-vps",
+      "category": "knowledge",
+      "tags": [
+        "机场和VPS区别",
+        "VPS自建",
+        "网络百科"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/airport-vs-vps/",
+      "chineseChars": 389
+    },
+    {
+      "title": "IPLC 专线和普通中转有什么区别？看懂机场线路架构不交智商税",
+      "description": "深入浅出对比直连、公网中转（Relay）与 IPLC/IEPL 专线的网络路径差异，解释为什么线路名称不能完全等同于晚高峰稳定性。",
+      "slug": "iplc-vs-relay",
+      "category": "knowledge",
+      "tags": [
+        "IPLC专线",
+        "中转机场",
+        "线路科普",
+        "网络百科"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/iplc-vs-relay/",
+      "chineseChars": 356
+    },
+    {
+      "title": "机场月付、季付、年付怎么选？从风险控制与真实省钱角度分析",
+      "description": "深度分析机场不同计费周期的利弊：为什么新手必须月付起步，什么条件下才考虑季付，以及如何评估年付潜在风险。",
+      "slug": "monthly-vs-annual-plan",
+      "category": "knowledge",
+      "tags": [
+        "月付机场",
+        "季付",
+        "年付",
+        "套餐研究"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/monthly-vs-annual-plan/",
+      "chineseChars": 244
+    },
+    {
+      "title": "节点倍率怎么算？看懂 0.5x、1x、2x 流量扣费规则避免流量秒光",
+      "description": "详细解释机场节点倍率的计算公式、为什么会出现高倍率与低倍率节点，以及如何在客户端中合理分配节点节省月度流量。",
+      "slug": "node-multiplier-explained",
+      "category": "knowledge",
+      "tags": [
+        "节点倍率",
+        "流量计算",
+        "套餐研究"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/node-multiplier-explained/",
+      "chineseChars": 312
+    },
+    {
+      "title": "机场订阅链接是什么？原理解析、导入方法与安全注意事项",
+      "description": "通俗解释机场订阅链接（Subscription URL）的工作原理、为什么能一键同步所有节点，以及订阅链接泄露后的补救措施。",
+      "slug": "what-is-subscription-link",
+      "category": "knowledge",
+      "tags": [
+        "订阅链接",
+        "机场订阅",
+        "新手百科"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/what-is-subscription-link/",
+      "chineseChars": 342
+    },
+    {
+      "title": "梯子推荐新手选择指南（2026）：手机与电脑怎么选才省心？",
+      "description": "面向非技术背景新手的梯子选择指南：从 Windows、Mac、Android、iPhone 设备适配出发，讲清月付预算、规则分流与常见误区。",
+      "slug": "ladder-beginner-guide",
+      "category": "ladder-guides",
+      "tags": [
+        "梯子推荐",
+        "新手梯子",
+        "手机梯子",
+        "电脑梯子"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/ladder-beginner-guide/",
+      "chineseChars": 319
+    },
+    {
+      "title": "边缘节点深度评测（2026）：25元/月100GB中高档位，多花7元值不值得关注？",
+      "description": "TIZI HAOYONG 边缘节点（EdgeNova）独立评测：客观拆解25元/100GB（0.25元/GB）定价定位、优惠码xk808、与18元档位的差价分析及审慎选购建议。",
+      "slug": "bianyuanjiedian-review",
+      "category": "reviews",
+      "tags": [
+        "边缘节点",
+        "EdgeNova",
+        "机场评测",
+        "100GB套餐"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/reviews/bianyuanjiedian-review/",
+      "chineseChars": 1099
+    },
+    {
+      "title": "光年梯深度评测（2026）：18元/月120GB，每GB仅0.15元的月付主力方案值不值得选？",
+      "description": "TIZI HAOYONG 编辑部对光年梯（GuangNianTi）的独立资料核验与深度评测：拆解18元/120GB套餐结构、每GB流量成本、优惠码GNT80使用方法、适用人群及待实测项目说明。",
+      "slug": "guangnianti-review",
+      "category": "reviews",
+      "tags": [
+        "光年梯",
+        "机场评测",
+        "高性价比机场",
+        "18元月付"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/reviews/guangnianti-review/",
+      "chineseChars": 2108
+    },
+    {
+      "title": "极连云深度评测（2026）：18元/月100GB标准档位，均衡月付主力的客观分析",
+      "description": "TIZI HAOYONG 极连云（JiLianYun）独立深度评测：分析18元/100GB（0.18元/GB）套餐价值、优惠码JLY888、与光年梯的横向对比及真实风险提示。",
+      "slug": "jilianyun-review",
+      "category": "reviews",
+      "tags": [
+        "极连云",
+        "机场评测",
+        "100GB机场",
+        "月付推荐"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/reviews/jilianyun-review/",
+      "chineseChars": 1476
+    },
+    {
+      "title": "可信云深度评测（2026）：15元/月60GB入门增量档，与同价位竞品对比分析",
+      "description": "TIZI HAOYONG 可信云（KeXinYun）独立评测：剖析15元/60GB（0.25元/GB）套餐优势、优惠码kxy80、原始推广链接核验说明及适用人群建议。",
+      "slug": "kexinyun-review",
+      "category": "reviews",
+      "tags": [
+        "可信云",
+        "15元机场",
+        "60GB套餐",
+        "机场评测"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/reviews/kexinyun-review/",
+      "chineseChars": 1072
+    },
+    {
+      "title": "快狸深度评测（2026）：15元/月50GB入门档位，适合轻度用户与备用订阅吗？",
+      "description": "TIZI HAOYONG 快狸（KuaiLi）独立评测：剖析15元/50GB（0.30元/GB）套餐定位、优惠码kl888使用说明、与同价位品牌对比及适用场景分析。",
+      "slug": "kuaili-review",
+      "category": "reviews",
+      "tags": [
+        "快狸",
+        "便宜机场",
+        "15元梯子",
+        "备用机场"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/reviews/kuaili-review/",
+      "chineseChars": 1055
+    },
+    {
+      "title": "速界深度评测（2026）：15元/月50GB轻量化月付方案，备用与日常该如何评估？",
+      "description": "TIZI HAOYONG 速界（SuJie）独立评测：解析15元/50GB套餐结构、优惠码sujie888、单位流量成本及在双机场备用架构中的实际定位。",
+      "slug": "sujie-review",
+      "category": "reviews",
+      "tags": [
+        "速界",
+        "机场评测",
+        "15元月付",
+        "轻度梯子"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/reviews/sujie-review/",
+      "chineseChars": 962
+    },
+    {
+      "title": "机场连接成功但无法打开网页怎么办？6 步标准化故障排查指南",
+      "description": "问题表现、常见原因、检查步骤与解决方案：系统解决代理客户端显示已连接却打不开任何网页、系统代理冲突、系统时间偏差与 DNS 污染问题。",
+      "slug": "connected-but-no-internet",
+      "category": "troubleshooting",
+      "tags": [
+        "打不开网页",
+        "连接超时",
+        "DNS问题",
+        "故障排查"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/connected-but-no-internet/",
+      "chineseChars": 443
+    },
+    {
+      "title": "机场晚高峰速度慢怎么办？20:00–23:00 卡顿原因分析与提速排查步骤",
+      "description": "标准化故障排查指南：解析晚高峰延迟飙升、视频缓冲卡顿的底层原因，提供节点切换、协议排查与本地网络诊断步骤。",
+      "slug": "peak-hour-slow",
+      "category": "troubleshooting",
+      "tags": [
+        "晚高峰慢",
+        "速度慢",
+        "延迟高",
+        "故障排查"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/peak-hour-slow/",
+      "chineseChars": 348
+    },
+    {
+      "title": "机场流量不够怎么办？5 个立竿见影的省流排查与升级方案",
+      "description": "问题表现、常见原因、检查步骤与解决方案：系统排查机场流量消耗过快的元凶（全局模式、高倍率节点、后台云同步），并给出合理的流量升级建议。",
+      "slug": "traffic-not-enough",
+      "category": "troubleshooting",
+      "tags": [
+        "流量不够",
+        "省流量",
+        "故障排查"
+      ],
+      "pubDate": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "url": "/articles/traffic-not-enough/",
+      "chineseChars": 338
+    }
+  ]
+}

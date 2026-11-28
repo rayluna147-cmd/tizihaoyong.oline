@@ -1,0 +1,40 @@
+{
+  "name": "tizihaoyong-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TIZI HAOYONG（梯子好用）— 面向中文用户的机场推荐、梯子推荐、品牌档案、套餐价格比较、网络知识、AI 使用教程、客户端教程与网络故障排查平台",
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run prebuild:data && next build && npm run postbuild:index",
+    "prebuild:data": "tsx scripts/validate-data.ts && tsx scripts/generate-seo.ts",
+    "postbuild:index": "npx pagefind --site out",
+    "validate": "tsx scripts/validate-data.ts",
+    "verify": "tsx scripts/verify-build.ts",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "gsap": "^3.12.7",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remark": "^15.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-html": "^16.0.1",
+    "three": "^0.174.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.9",
+    "@types/node": "^22.13.5",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@types/three": "^0.174.0",
+    "pagefind": "^1.3.0",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.0.9",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
