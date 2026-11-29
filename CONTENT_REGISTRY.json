@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28",
-  "totalRoutes": 49,
+  "updatedAt": "2026-11-29",
+  "totalRoutes": 50,
   "articles": [
     {
       "title": "ChatGPT 完整使用入门教程（2026）：账号准备、提示词结构与高效办公技巧",
@@ -16,7 +16,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/chatgpt-beginner-guide/",
-      "chineseChars": 4355
+      "chineseChars": 5423
     },
     {
       "title": "Claude 与 Gemini 使用指南（2026）：核心能力对比与多 AI 协同工作流",
@@ -32,7 +32,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/claude-gemini-guide/",
-      "chineseChars": 4349
+      "chineseChars": 5417
     },
     {
       "title": "机场推荐新手完整选择指南（2026）：从月付门槛、流量成本到避坑清单",
@@ -48,7 +48,24 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/airport-beginner-guide/",
-      "chineseChars": 4509
+      "chineseChars": 5577
+    },
+    {
+      "title": "机场跑路前常见预警信号（2026）：8 个真实高危征兆与低风险月付防坑指南",
+      "description": "TIZI HAOYONG 深度避坑长文：系统梳理代理机场跑路或停止维护前最常见的 8 个预警信号、资金风险控制模型、双订阅应急方案与月付止损清单，帮你守住钱包与网络稳定性。",
+      "slug": "airport-rugpull-warning-signs",
+      "category": "airport-guides",
+      "tags": [
+        "机场避坑",
+        "机场跑路",
+        "月付机场",
+        "机场推荐",
+        "梯子选型"
+      ],
+      "pubDate": "2026-11-29",
+      "updatedDate": "2026-11-29",
+      "url": "/articles/airport-rugpull-warning-signs/",
+      "chineseChars": 4599
     },
     {
       "title": "Android 客户端选择和使用指南（2026）：v2rayNG、FlClash 与 Hiddify 怎么选？",
@@ -64,7 +81,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/android-clients-guide/",
-      "chineseChars": 4304
+      "chineseChars": 5372
     },
     {
       "title": "Clash Verge Rev 使用教程（2026）：Windows 与 macOS 安装、导入订阅与规则分流",
@@ -80,7 +97,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/clash-verge-rev-guide/",
-      "chineseChars": 4436
+      "chineseChars": 5504
     },
     {
       "title": "Shadowrocket（小火箭）使用教程（2026）：iPhone/iPad 安装、订阅导入与分流设置",
@@ -96,7 +113,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/shadowrocket-guide/",
-      "chineseChars": 4346
+      "chineseChars": 5414
     },
     {
       "title": "v2rayN 订阅导入教程（2026）：Windows 经典多核心客户端配置指南",
@@ -112,7 +129,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/v2rayn-subscription-guide/",
-      "chineseChars": 4390
+      "chineseChars": 5458
     },
     {
       "title": "Windows 机场客户端使用教程（2026）：Clash Verge Rev、v2rayN 与 Hiddify 选型",
@@ -128,7 +145,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/windows-clients-guide/",
-      "chineseChars": 4262
+      "chineseChars": 5330
     },
     {
       "title": "机场和 VPN 有什么区别：协议、分流、价格与适用场景完整对比",
@@ -143,7 +160,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/airport-vs-vpn-guide/",
-      "chineseChars": 4455
+      "chineseChars": 5523
     },
     {
       "title": "机场和 VPS 自建有什么区别？成本、维护难度与稳定性真实对比",
@@ -158,7 +175,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/airport-vs-vps/",
-      "chineseChars": 4389
+      "chineseChars": 5457
     },
     {
       "title": "IPLC 专线和普通中转有什么区别？看懂机场线路架构不交智商税",
@@ -174,7 +191,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/iplc-vs-relay/",
-      "chineseChars": 4357
+      "chineseChars": 5425
     },
     {
       "title": "机场月付、季付、年付怎么选？从风险控制与真实省钱角度分析",
@@ -190,7 +207,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/monthly-vs-annual-plan/",
-      "chineseChars": 4245
+      "chineseChars": 5313
     },
     {
       "title": "节点倍率怎么算？看懂 0.5x、1x、2x 流量扣费规则避免流量秒光",
@@ -205,7 +222,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/node-multiplier-explained/",
-      "chineseChars": 4309
+      "chineseChars": 5377
     },
     {
       "title": "机场订阅链接是什么？原理解析、导入方法与安全注意事项",
@@ -220,7 +237,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/what-is-subscription-link/",
-      "chineseChars": 4342
+      "chineseChars": 5410
     },
     {
       "title": "梯子推荐新手选择指南（2026）：手机与电脑怎么选才省心？",
@@ -236,7 +253,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/ladder-beginner-guide/",
-      "chineseChars": 4316
+      "chineseChars": 5384
     },
     {
       "title": "边缘节点深度评测（2026）：25元/月100GB中高档位，多花7元值不值得关注？",
@@ -348,7 +365,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/connected-but-no-internet/",
-      "chineseChars": 4539
+      "chineseChars": 5607
     },
     {
       "title": "机场晚高峰速度慢怎么办？20:00–23:00 卡顿原因分析与提速排查步骤",
@@ -364,7 +381,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/peak-hour-slow/",
-      "chineseChars": 4442
+      "chineseChars": 5510
     },
     {
       "title": "机场流量不够怎么办？5 个立竿见影的省流排查与升级方案",
@@ -379,7 +396,7 @@
       "pubDate": "2026-11-28",
       "updatedDate": "2026-11-28",
       "url": "/articles/traffic-not-enough/",
-      "chineseChars": 4432
+      "chineseChars": 5500
     }
   ]
 }
