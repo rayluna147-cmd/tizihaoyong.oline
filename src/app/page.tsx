@@ -55,7 +55,7 @@ export default async function HomePage() {
 
   return (
     <div className="bg-[#08090B]">
-      <JsonLd data={buildBrandItemListJsonLd('TIZI HAOYONG 六大收录品牌推荐榜', brands)} />
+      <JsonLd data={buildBrandItemListJsonLd('TIZI HAOYONG 收录品牌推荐榜', brands)} />
       <JsonLd data={buildFaqJsonLd(HOME_FAQS)} />
 
       {/* 01. CHROME NOIR HERO */}
@@ -197,7 +197,7 @@ export default async function HomePage() {
           <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <div className="font-mono text-[11px] tracking-[0.2em] text-[#858B93]">04 // BRAND ARCHIVE</div>
-              <h2 className="mt-1 text-2xl font-bold text-[#F0F2F4]">六大收录品牌档案</h2>
+              <h2 className="mt-1 text-2xl font-bold text-[#F0F2F4]">收录品牌档案（共 {brands.length} 家 · 持续更新）</h2>
             </div>
             <Link href="/brands/" className="inline-flex items-center gap-1 text-xs text-[#C7CCD2] hover:text-[#F0F2F4]">
               <span>进入完整品牌档案库</span>
@@ -325,11 +325,12 @@ export default async function HomePage() {
           </div>
 
           <div className="overflow-x-auto pb-2">
-            <div className="grid min-w-[900px] grid-cols-6 gap-3">
+            <div className="flex gap-3">
               {brands.map((b) => {
-                const barWidth = Math.min(100, Math.round((b.monthlyTrafficGb / 120) * 100));
+                const maxTraffic = Math.max(...brands.map((x) => x.monthlyTrafficGb), 120);
+                const barWidth = Math.min(100, Math.round((b.monthlyTrafficGb / maxTraffic) * 100));
                 return (
-                  <div key={b.id} className="border border-[#C7CCD2]/15 bg-[#111317] p-4 flex flex-col justify-between">
+                  <div key={b.id} className="w-[220px] shrink-0 border border-[#C7CCD2]/15 bg-[#111317] p-4 flex flex-col justify-between">
                     <div>
                       <div className="font-mono text-[10px] text-[#858B93]">0{b.rank} // {b.tier}</div>
                       <div className="mt-1 text-base font-bold text-[#F0F2F4]">{b.name}</div>
@@ -400,7 +401,7 @@ export default async function HomePage() {
               <div className="mb-6 flex items-end justify-between">
                 <div>
                   <div className="font-mono text-[11px] tracking-[0.2em] text-[#858B93]">09 // DEEP REVIEWS</div>
-                  <h2 className="mt-1 text-2xl font-bold text-[#F0F2F4]">六大品牌深度评测</h2>
+                  <h2 className="mt-1 text-2xl font-bold text-[#F0F2F4]">品牌深度评测</h2>
                 </div>
                 <Link href="/reviews/" className="text-xs text-[#C7CCD2] hover:text-[#F0F2F4]">
                   全部评测 →

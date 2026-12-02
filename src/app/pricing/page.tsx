@@ -9,9 +9,9 @@ import { AffiliateNotice } from '@/components/AffiliateNotice';
 import { JsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: '套餐价格中心：六大收录品牌月付原价、月流量与每 GB 成本对比',
+  title: '套餐价格中心：收录品牌月付原价、月流量与每 GB 成本对比',
   description:
-    'TIZI HAOYONG 套餐研究与价格中心：透明对比光年梯、极连云、快狸、速界、边缘节点与可信云的月付价格、月流量额度、每 GB 单价与专属优惠码。',
+    'TIZI HAOYONG 套餐研究与价格中心：透明对比所有收录机场与梯子品牌的月付价格、月流量额度、每 GB 单价与专属优惠码，持续更新。',
   alternates: { canonical: `${SITE_CONFIG.domain}/pricing/` },
 };
 

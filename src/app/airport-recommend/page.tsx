@@ -71,7 +71,7 @@ export default async function AirportRecommendPage() {
           </p>
           <div className="mt-6 flex flex-wrap gap-3 font-mono text-xs text-[#858B93]">
             <span className="border border-[#C7CCD2]/20 bg-[#17191D] px-3 py-1">更新时间：{SITE_CONFIG.updatedAt}</span>
-            <span className="border border-[#C7CCD2]/20 bg-[#17191D] px-3 py-1">收录品牌：6 家（公开数据核验）</span>
+            <span className="border border-[#C7CCD2]/20 bg-[#17191D] px-3 py-1">收录品牌：{brands.length} 家（持续更新）</span>
             <Link href="/ladder-recommend/" className="border border-[#C7CCD2]/35 px-3 py-1 text-[#F0F2F4] hover:bg-[#17191D]">
               切换至：梯子推荐专题 →
             </Link>

@@ -7,16 +7,22 @@ const ROOT = process.cwd();
 const brandsPath = path.join(ROOT, 'data', 'brands.json');
 const brandsRaw = JSON.parse(fs.readFileSync(brandsPath, 'utf-8'));
 
-if (!Array.isArray(brandsRaw) || brandsRaw.length !== 6) {
-  throw new Error(`Expected exactly 6 brands in data/brands.json, found ${brandsRaw.length}`);
+if (!Array.isArray(brandsRaw) || brandsRaw.length === 0) {
+  throw new Error('data/brands.json must contain at least 1 brand.');
 }
 
 const brands = brandsRaw.map((b: unknown) => BrandSchema.parse(b));
-const expectedOrder = ['guangnianti', 'jilianyun', 'kuaili', 'sujie', 'bianyuanjiedian', 'kexinyun'];
-const actualOrder = brands.sort((a, b) => a.rank - b.rank).map((b) => b.id);
+const ids = new Set<string>();
+const slugs = new Set<string>();
+const ranks = new Set<number>();
 
-if (JSON.stringify(actualOrder) !== JSON.stringify(expectedOrder)) {
-  throw new Error(`Brand rank order mismatch: ${actualOrder.join(', ')}`);
+for (const b of brands) {
+  if (ids.has(b.id)) throw new Error(`Duplicate brand id: ${b.id}`);
+  if (slugs.has(b.slug)) throw new Error(`Duplicate brand slug: ${b.slug}`);
+  if (ranks.has(b.rank)) throw new Error(`Duplicate brand rank: ${b.rank}`);
+  ids.add(b.id);
+  slugs.add(b.slug);
+  ranks.add(b.rank);
 }
 
 const contentDir = path.join(ROOT, 'content');
@@ -31,14 +37,14 @@ function walk(dir: string): string[] {
 }
 
 const files = walk(contentDir);
-const slugs = new Set<string>();
+const articleSlugs = new Set<string>();
 for (const file of files) {
   const { data } = matter(fs.readFileSync(file, 'utf-8'));
   const fm = ArticleFrontmatterSchema.parse(data);
-  if (slugs.has(fm.slug)) {
+  if (articleSlugs.has(fm.slug)) {
     throw new Error(`Duplicate article slug detected: ${fm.slug}`);
   }
-  slugs.add(fm.slug);
+  articleSlugs.add(fm.slug);
 }
 
-console.log(`✅ Zod validation passed: ${brands.length} brands, ${files.length} articles.`);
+console.log(`✅ Zod validation passed: ${brands.length} brands (dynamic), ${files.length} articles.`);

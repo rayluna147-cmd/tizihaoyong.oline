@@ -62,7 +62,7 @@ export function InteractiveRanking({
         <div className="flex flex-wrap items-center gap-2">
           {(
             [
-              ['ALL', '全部六大品牌'],
+              ['ALL', `全部收录品牌（${brands.length}）`],
               ['UNDER_18', '18元以内月付'],
               ['HIGH_TRAFFIC', '100GB及以上'],
               ['PRIMARY_FEATURED', '核心与精选'],

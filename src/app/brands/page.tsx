@@ -9,9 +9,9 @@ import { AffiliateNotice } from '@/components/AffiliateNotice';
 import { JsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: '品牌档案总览：六大收录机场与梯子品牌透明资料库',
+  title: '品牌档案总览：持续更新的机场与梯子品牌透明资料库',
   description:
-    'TIZI HAOYONG 品牌档案库：集中管理光年梯、极连云、快狸、速界、边缘节点、可信云的公开月付原价、月流量、每 GB 成本、优惠码、资料完整度与深度评测入口。',
+    'TIZI HAOYONG 品牌档案库：集中管理所有收录机场与梯子品牌的公开月付原价、月流量、每 GB 成本、优惠码、资料完整度与深度评测入口，长期持续更新。',
   alternates: { canonical: `${SITE_CONFIG.domain}/brands/` },
 };
 
@@ -29,7 +29,9 @@ export default function BrandsPage() {
       <JsonLd data={buildBrandItemListJsonLd('TIZI HAOYONG 品牌档案库', brands)} />
 
       <div className="border-b border-[#C7CCD2]/15 pb-8">
-        <div className="font-mono text-xs tracking-[0.22em] text-[#858B93]">BRAND REGISTRY // 06 ACTIVE</div>
+        <div className="font-mono text-xs tracking-[0.22em] text-[#858B93]">
+          BRAND REGISTRY // {String(brands.length).padStart(2, '0')} ACTIVE
+        </div>
         <h1 className="mt-2 text-chrome text-3xl font-bold sm:text-4xl">品牌档案总览</h1>
         <p className="mt-3 max-w-3xl text-sm text-[#C7CCD2]">
           所有品牌数据统一由 <code>brands.json</code> 维护并通过 Zod Schema 校验，确保价格、流量、优惠码与推广链接全站一致。缺失实测指标明确标记为待实测。
