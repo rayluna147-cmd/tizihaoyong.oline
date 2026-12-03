@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29",
-  "totalRoutes": 50,
+  "updatedAt": "2026-12-03",
+  "totalRoutes": 51,
   "articles": [
     {
       "title": "ChatGPT 完整使用入门教程（2026）：账号准备、提示词结构与高效办公技巧",
@@ -35,6 +35,23 @@
       "chineseChars": 5417
     },
     {
+      "title": "AI 编程工具 Cursor 网络配置指南（2026）：解决连接超时、HTTP/2 报错与代理分流实战",
+      "description": "TIZI HAOYONG 深度实操教程：系统解决 Cursor IDE 提示 Connection failed、Unable to reach the model provider、HTTP/2 协议冲突与终端不走代理问题，附 Windows/macOS Clash Verge Rev 配置清单。",
+      "slug": "cursor-ai-network-proxy-guide",
+      "category": "ai-tutorials",
+      "tags": [
+        "Cursor网络配置",
+        "AI编程",
+        "AI教程",
+        "Clash Verge Rev",
+        "TUN模式"
+      ],
+      "pubDate": "2026-12-03",
+      "updatedDate": "2026-12-03",
+      "url": "/articles/cursor-ai-network-proxy-guide/",
+      "chineseChars": 5094
+    },
+    {
       "title": "机场推荐新手完整选择指南（2026）：从月付门槛、流量成本到避坑清单",
       "description": "专为初次接触代理机场的新手准备的完整选择指南：讲透月付原则、每GB成本计算、线路术语辨别、客户端搭配与防跑路避坑建议。",
       "slug": "airport-beginner-guide",
@@ -65,7 +82,7 @@
       "pubDate": "2026-11-29",
       "updatedDate": "2026-11-29",
       "url": "/articles/airport-rugpull-warning-signs/",
-      "chineseChars": 4599
+      "chineseChars": 5667
     },
     {
       "title": "Android 客户端选择和使用指南（2026）：v2rayNG、FlClash 与 Hiddify 怎么选？",

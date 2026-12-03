@@ -20,6 +20,13 @@
       <description>客观对比 Anthropic Claude 与 Google Gemini 在长文本写作、代码工程、多模态理解与日常检索上的优势，帮助你搭建高效的个人 AI 工作流。</description>
     </item>
     <item>
+      <title>AI 编程工具 Cursor 网络配置指南（2026）：解决连接超时、HTTP/2 报错与代理分流实战</title>
+      <link>https://tizihaoyong.online/articles/cursor-ai-network-proxy-guide/</link>
+      <guid>https://tizihaoyong.online/articles/cursor-ai-network-proxy-guide/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>TIZI HAOYONG 深度实操教程：系统解决 Cursor IDE 提示 Connection failed、Unable to reach the model provider、HTTP/2 协议冲突与终端不走代理问题，附 Windows/macOS Clash Verge Rev 配置清单。</description>
+    </item>
+    <item>
       <title>机场推荐新手完整选择指南（2026）：从月付门槛、流量成本到避坑清单</title>
       <link>https://tizihaoyong.online/articles/airport-beginner-guide/</link>
       <guid>https://tizihaoyong.online/articles/airport-beginner-guide/</guid>
