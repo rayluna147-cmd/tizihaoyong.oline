@@ -1,4 +1,10 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
+
+export const metadata: Metadata = {
+  title: '404 页面未找到',
+  description: '您访问的页面不存在或已移动，请返回 TIZI HAOYONG（梯子好用）首页或机场推荐专题。',
+};
 
 export default function NotFound() {
   return (
