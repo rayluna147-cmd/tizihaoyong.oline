@@ -73,13 +73,13 @@ export default async function HomePage() {
                 <p className="font-mono text-sm tracking-[0.3em] text-[#858B93] uppercase">
                   TIZI HAOYONG · 梯子好用
                 </p>
-                <h1 className="text-chrome text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl leading-[1.12]">
-                  找到真正适合自己的网络连接方式。
+                <h1 className="text-chrome text-3xl font-bold tracking-tight sm:text-5xl lg:text-[52px] leading-[1.15]">
+                  机场推荐：2026稳定机场、性价比机场与选择指南
                 </h1>
               </div>
 
               <p className="max-w-2xl text-base leading-relaxed text-[#C7CCD2] sm:text-lg">
-                机场推荐、梯子推荐、品牌档案、套餐研究与网络知识。以透明公开的价格与流量数据为基础，拒绝虚构测速与营销话术，帮助中文用户建立清晰的网络服务选择标准。
+                本站是一份面向中文用户的2026机场推荐指南，系统整理稳定机场选择标准、性价比机场对比、机场品牌评测、机场套餐对比、线路类型分析与 Clash/小火箭客户端兼容知识，拒绝虚构测速与营销话术。
               </p>
 
               {/* 02. DUAL CORE ENTRY POINTS (Equal Strategic Weight) */}
@@ -197,7 +197,7 @@ export default async function HomePage() {
           <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <div className="font-mono text-[11px] tracking-[0.2em] text-[#858B93]">04 // BRAND ARCHIVE</div>
-              <h2 className="mt-1 text-2xl font-bold text-[#F0F2F4]">收录品牌档案（共 {brands.length} 家 · 持续更新）</h2>
+              <h2 className="mt-1 text-2xl font-bold text-[#F0F2F4]">2026机场推荐与品牌选择指南（共 {brands.length} 家 · 持续更新）</h2>
             </div>
             <Link href="/brands/" className="inline-flex items-center gap-1 text-xs text-[#C7CCD2] hover:text-[#F0F2F4]">
               <span>进入完整品牌档案库</span>
@@ -316,7 +316,7 @@ export default async function HomePage() {
           <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <div className="font-mono text-[11px] tracking-[0.2em] text-[#858B93]">07 // PRICING MATRIX</div>
-              <h2 className="mt-1 text-2xl font-bold text-[#F0F2F4]">套餐价格与单位流量成本矩阵</h2>
+              <h2 className="mt-1 text-2xl font-bold text-[#F0F2F4]">机场套餐价格与流量怎么比较？</h2>
             </div>
             <Link href="/pricing/" className="inline-flex items-center gap-1 text-xs text-[#C7CCD2] hover:text-[#F0F2F4]">
               <span>进入套餐研究与价格中心</span>
@@ -588,7 +588,7 @@ export default async function HomePage() {
           <div className="grid gap-12 lg:grid-cols-12">
             <div className="lg:col-span-7 space-y-4">
               <div className="font-mono text-[11px] tracking-[0.2em] text-[#858B93]">17 // FAQ</div>
-              <h2 className="text-2xl font-bold text-[#F0F2F4]">常见问题解答</h2>
+              <h2 className="text-2xl font-bold text-[#F0F2F4]">机场推荐常见问题</h2>
               <div className="divide-y divide-[#C7CCD2]/12 border border-[#C7CCD2]/15 bg-[#08090B]">
                 {HOME_FAQS.map((faq) => (
                   <div key={faq.question} className="p-5">

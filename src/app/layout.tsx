@@ -13,6 +13,10 @@ export const metadata: Metadata = {
     template: '%s | TIZI HAOYONG（梯子好用）',
   },
   description: SITE_CONFIG.defaultDescription,
+  icons: {
+    icon: '/favicon.svg',
+    shortcut: '/favicon.svg',
+  },
   openGraph: {
     type: 'website',
     locale: 'zh_CN',
@@ -20,11 +24,20 @@ export const metadata: Metadata = {
     siteName: `${SITE_CONFIG.name}（${SITE_CONFIG.chineseName}）`,
     title: SITE_CONFIG.defaultTitle,
     description: SITE_CONFIG.defaultDescription,
+    images: [
+      {
+        url: `${SITE_CONFIG.domain}/og-cover.svg`,
+        width: 1200,
+        height: 630,
+        alt: SITE_CONFIG.defaultTitle,
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: SITE_CONFIG.defaultTitle,
     description: SITE_CONFIG.defaultDescription,
+    images: [`${SITE_CONFIG.domain}/og-cover.svg`],
   },
   alternates: {
     canonical: `${SITE_CONFIG.domain}/`,
